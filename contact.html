@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inquire | Quiet Luxury Estate</title>
+    <meta name="description" content="Contact our elite brokers to inquire about luxury properties.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="brand">THE ESTATE</a>
+        <div class="nav-links">
+            <a href="properties.html">Lookbook</a>
+            <a href="about.html">Brokers</a>
+            <a href="contact.html" class="text-gold">Inquire</a>
+        </div>
+    </nav>
+
+    <main>
+        <section class="editorial-section" style="padding-top: 15vw;">
+            <div class="text-content">
+                <h2>Private <span class="text-gold">Consultation</span></h2>
+                <p>We operate with the utmost discretion. To request access to our unlisted portfolio or to arrange a private viewing, please submit your inquiry below.</p>
+                
+                <form class="contact-form" action="#" method="POST" onsubmit="event.preventDefault(); alert('Inquiry Sent Discreetly.');">
+                    <div class="form-group">
+                        <input type="text" id="name" required>
+                        <label for="name">Full Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required>
+                        <label for="email">Email Address</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="phone" required>
+                        <label for="phone">Phone Number</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="4" required></textarea>
+                        <label for="message">Your Inquiry</label>
+                    </div>
+                    <button type="submit">Submit Inquiry</button>
+                </form>
+            </div>
+            <div class="image-content" style="height: 100%;">
+                <img src="assets/luxury_detail_1779535245927.png" alt="Discreet Contact Background" style="filter: brightness(0.7);">
+            </div>
+        </section>
+    </main>
+
+    <footer style="margin-top: 5vw;">
+        <div class="footer-left">
+            &copy; 2026 The Estate. All Rights Reserved.
+        </div>
+        <div class="footer-right">
+            Jet Matte Black &middot; Brushed Champagne Gold
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
